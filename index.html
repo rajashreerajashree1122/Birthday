@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Special Surprise</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background: linear-gradient(-45deg, #ff512f, #dd2476, #24c6dc, #514a9d);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  overflow-x: hidden;
+  color: white;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  margin-top: 100px;
+}
+
+.unlock-text {
+  font-size: 40px;
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px yellow; }
+  to { text-shadow: 0 0 30px white; }
+}
+
+button {
+  padding: 15px 35px;
+  font-size: 20px;
+  background: gold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: orange;
+}
+
+.card {
+  display: none;
+  margin-top: 50px;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: scale(0.5);}
+  to {opacity: 1; transform: scale(1);}
+}
+
+h1 {
+  font-size: 50px;
+  animation: textGlow 1.5s infinite alternate;
+}
+
+@keyframes textGlow {
+  from { text-shadow: 0 0 10px #fff; }
+  to { text-shadow: 0 0 30px gold; }
+}
+
+img {
+  width: 220px;
+  border-radius: 50%;
+  border: 6px solid gold;
+  margin-top: 20px;
+  animation: zoom 3s infinite alternate;
+}
+
+@keyframes zoom {
+  from {transform: scale(1);}
+  to {transform: scale(1.1);}
+}
+
+.message {
+  margin-top: 30px;
+  font-size: 22px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 18px;
+  color: #fff;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic">
+  <source src="anna-song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+  <div class="unlock-text">🎁 Click to Unlock Surprise 🎁</div>
+  <button onclick="showSurprise()">Open Now</button>
+
+  <div class="card" id="surpriseCard">
+    <h1>🎉 Happy Birthday Madhu Annaaa... 🎉</h1>
+    
+    <img src="madhumohan.jpg" alt="Madhumohan">
+
+    <div class="message">
+      You are not just my teammate... 💛<br><br>
+      You are my own anna without being born in the same family 🥹✨<br><br>
+      Even Amazon gave me a good teammate but<br>life gave me a better brother in you
+      A gold bonding that life gifted me 👑<br><br>
+      Thank you for listening to me, guiding me,  
+      and always standing like a protective anna 🤍<br><br>
+      May your life be filled with success, peace,  
+      happiness and unlimited achievements 🚀🌟<br>
+      ipadiku/ udanpirava thangachi Rajashree
+    </div>
+
+    <div class="footer">
+      Forever grateful for you 💛✨
+    </div>
+  </div>
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById("surpriseCard").style.display = "block";
+  document.getElementById("bgMusic").play();
+}
+</script>
+
+</body>
+</html>
